@@ -30,6 +30,10 @@ This plugin is developed for ClassicPress, but will likely work on WordPress.
 
 ## Changelog
 
+### [Version 2.0.6](https://github.com/azurecurve/azrcrv-maintenance-mode/releases/tag/v2.0.6)
+
+* Update UpdateClient.class.php to 2.6.0.
+
 ### [Version 2.0.5](https://github.com/azurecurve/azrcrv-maintenance-mode/releases/tag/v2.0.5)
 
 * Update readme.md and remove readme.txt (not required for ClassicPress).

@@ -3,7 +3,7 @@
  * ------------------------------------------------------------------------------
  * Plugin Name:		Maintenance Mode
  * Description:		Switches the site into maintenance mode for users.
- * Version:			2.0.5
+ * Version:			2.0.6
  * Requires CP:		1.0
  * Requires PHP:	8.2
  * Author:			azurecurve
